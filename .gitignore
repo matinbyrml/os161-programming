@@ -1,0 +1,9 @@
+# OS/161 Ignore File
+*.o
+*.a
+*~
+# Ignore the build and root directories where compiled kernels/userland go
+root/
+build/
+# Ignore compile db if you use clangd
+compile_commands.json
